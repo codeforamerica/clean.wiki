@@ -1,3 +1,4 @@
+# Rights and Responsibilities
 ## You have a responsibility to:
 - Give the County all information needed to determine your eligibility.
 - Give the County proof of the information you have when it is needed.
