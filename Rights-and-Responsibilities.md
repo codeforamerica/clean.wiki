@@ -42,3 +42,5 @@ the County is the same as saying that you do not have that expense and you will 
 CalFresh benefits.
 - Let the County know if you would like someone else to use your CalFresh benefits for your household or help
 with your CalFresh case (Authorized Representative).
+
+Source: [CF285](http://www.cdss.ca.gov/cdssweb/entres/forms/English/CF285.pdf).
