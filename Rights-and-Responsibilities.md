@@ -1,4 +1,7 @@
-# Rights and Responsibilities
+# What is this?
+This page tells you what rights and responsibility you have when you apply for CalFresh. It is copied word-for-word from the official [CalFresh application in California](http://www.cdss.ca.gov/cdssweb/entres/forms/English/CF285.pdf).
+***
+
 ## You have a responsibility to:
 - Give the County all information needed to determine your eligibility.
 - Give the County proof of the information you have when it is needed.
