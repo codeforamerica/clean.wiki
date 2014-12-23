@@ -1,5 +1,6 @@
 If you have a disability or need help with this application, let the County Welfare Department (County) know and
 someone will help you.
+
 If you prefer to speak, read, or write in a language other than English, the County will get someone to help you
 at no cost to you.
 
