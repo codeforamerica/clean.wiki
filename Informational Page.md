@@ -53,7 +53,7 @@ and the amount of benefits you can get.
 - Unearned income (Unemployment benefits, SSI, Social Security, Veteran’s benefits, child support, worker’s compensation, school grants or loans, rental income, etc.).
 - Lawful immigration status ONLY for noncitizens applying for benefits (an Alien Registration Card, visa) *NOTE:* Certain noncitizens applying for immigration status based on domestic violence, crime prosecution or trafficking may not need this proof. They also may not need a Social Security Number
 
-##Proof Needed to Get _More_ CalFresh Benefits
+##Proof Needed to Get More CalFresh Benefits
 - Housing costs (rent receipts, mortgage bills,
 property tax bill, insurance documents).
 - Phone and utility costs.
