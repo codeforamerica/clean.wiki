@@ -1,9 +1,3 @@
-##Plain language summary
-
-
-(original below)
-***
-
 If you have a disability or need help with this application, let the County Welfare Department (County) know and
 someone will help you.
 
