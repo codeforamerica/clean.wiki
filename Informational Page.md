@@ -2,7 +2,9 @@ If you have a disability or need help with this application, let the County Welf
 someone will help you.
 If you prefer to speak, read, or write in a language other than English, the County will get someone to help you
 at no cost to you.
-How do I apply?
+
+##How do I apply?
+
 Use this application if you are applying for CalFresh benefits only. CalFresh is a food assistance program to help
 you with the cost of buying food for your household. If you wish to apply for programs other than CalFresh such
 as, CalWORKs or Medi-Cal, please ask for an application to apply for other programs. You can also apply for
@@ -13,7 +15,8 @@ signature (question 1 on page 1) to begin the application process.
 • Give the application to the County in person, by mail, by fax, or online.
 • The day the County receives your signed application starts the time to give you an answer on whether you can
 get benefits. If you are in an institution, this time starts from the day you leave.
-What do I do next?
+
+##What do I do next?
 • Read about your rights and your responsibilities (Program Rules pages 1 through 3) before you sign the
 application.
 • You must have an interview with the County to discuss your application. Most interviews are done by phone,
@@ -33,13 +36,13 @@ To help the County see if you can get benefits in three days, please answer ques
 and give the County proof of your identify (if you have it) with the application.
 The County will send you a letter to let you know if your household is approved or denied CalFresh benefits.
 
-What do I need for my interview?
+##What do I need for my interview?
 To avoid delays, bring proof of the following with you to your interview. Keep your interview even if you do not
 have the proof. The County may be able to help if you need help getting proof. During the interview, the County
 will go over the information on the application and will ask you questions to see if you can get CalFresh benefits
 and the amount of benefits you can get.
 
-Proof Needed to Get Benefits
+##Proof Needed to Get Benefits
 • Identification (Driver’s License, State ID card,
 passport).
 • Where you live (a rental agreement, current bill
@@ -65,7 +68,7 @@ crime prosecution or trafficking may not need this
 proof. They also may not need a Social Security
 Number
 
-Proof Needed to Get More CalFresh Benefits
+##Proof Needed to Get More CalFresh Benefits
 • Housing costs (rent receipts, mortgage bills,
 property tax bill, insurance documents).
 • Phone and utility costs.
@@ -77,7 +80,7 @@ school, or participating in a required work activity.
 • Child support paid by a person in your
 household.
 
-How do I get/use my CalFresh benefits?
+##How do I get/use my CalFresh benefits?
 • The County will mail or give you a plastic Electronic Benefit Transfer (EBT) card. Benefits will be put on the
 card when your application is approved. Sign your card when you get it. You will set up a Personal Identification
 Number (PIN) to use your card.
@@ -94,7 +97,7 @@ near you that accept EBT please go to: https://www.ebt.ca.gov or https://www.sna
 • CalFresh benefits are only for you and your household members. Keep your benefits safe. Do not give out
 your PIN number. Do not keep your PIN number with your EBT card. 
 
-What if I am homeless?
+##What if I am homeless?
 Please let the County know right away if you are homeless so they can help you figure out an address to use to
 accept your application and get notices from the County regarding your case. For CalFresh, homeless means
 you are:
