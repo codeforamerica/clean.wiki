@@ -1,6 +1,6 @@
 Welcome to the calfresh-and-so-clean wiki!
 
-## Chunks of legal information from the CF 285 application
+## Chunks of legal info
 Here's the source for the CF 285 CalFresh application: http://www.cdss.ca.gov/cdssweb/entres/forms/English/CF285.pdf
 
 And here are some dense chunks of info/legalese that we're going to include (with plain language summaries!) in the project:
