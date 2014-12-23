@@ -1,4 +1,3 @@
-# CalFresh Program Rules and Penalties
 You are committing a crime if you give false or wrong information, or do not give all the information **on purpose** to try to get CalFresh benefits that you are not eligible to receive, or to help someone else get benefits that they are not eligible to receive. You must pay back any benefits you get that you were not eligible to receive.
 
 | I understand that if I... | I may... |
