@@ -88,6 +88,8 @@ accept your application and get notices from the County regarding your case. For
 you are:
 
 A. Staying in a supervised shelter, halfway house, or similar place.
+
 B. Staying at the home of another person or family for no more than 90 days straight.
+
 C. Sleeping in a place not designed for, or normally used as, a place to sleep (e.g., a hallway, a bus station,
 a lobby, or similar places).
