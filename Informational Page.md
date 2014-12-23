@@ -49,13 +49,11 @@ and the amount of benefits you can get.
 - Where you live (a rental agreement, current bill with your address listed).
 - Social Security Numbers (see note below about certain noncitizens).
 - Money in the bank for all the people in your household (recent bank statements).
-- Earned income of everyone in your household for the past 30 days (recent pay stubs, a work statement from an employer). NOTE: If selfemployed, income and expense or tax records.
+- Earned income of everyone in your household for the past 30 days (recent pay stubs, a work statement from an employer). *NOTE:* If selfemployed, income and expense or tax records.
 - Unearned income (Unemployment benefits, SSI, Social Security, Veteran’s benefits, child support, worker’s compensation, school grants or loans, rental income, etc.).
-- Lawful immigration status ONLY for noncitizens applying for benefits (an Alien Registration Card, visa)
+- Lawful immigration status ONLY for noncitizens applying for benefits (an Alien Registration Card, visa) *NOTE:* Certain noncitizens applying for immigration status based on domestic violence, crime prosecution or trafficking may not need this proof. They also may not need a Social Security Number
 
-NOTE: Certain noncitizens applying for immigration status based on domestic violence, crime prosecution or trafficking may not need this proof. They also may not need a Social Security Number
-
-##Proof Needed to Get More CalFresh Benefits
+##Proof Needed to Get _More_ CalFresh Benefits
 - Housing costs (rent receipts, mortgage bills,
 property tax bill, insurance documents).
 - Phone and utility costs.
