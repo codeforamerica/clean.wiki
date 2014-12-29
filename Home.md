@@ -8,7 +8,6 @@ And here are some dense chunks of info/legalese that we're going to include (wit
 - [Rights and Responsibilities](https://github.com/codeforamerica/calfresh-and-so-clean/wiki/Rights-and-Responsibilities)
 - [CalFresh Program Rules and Penalties](https://github.com/codeforamerica/calfresh-and-so-clean/wiki/CalFresh-Program-Rules-and-Penalties)
 - [Signature preamble](https://github.com/codeforamerica/calfresh-and-so-clean/wiki/signature-preamble)
-- [Plain language summary](https://github.com/codeforamerica/calfresh-and-so-clean/wiki/plain-language)
 
 ## Research
 
