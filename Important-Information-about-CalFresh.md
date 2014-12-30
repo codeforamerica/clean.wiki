@@ -95,7 +95,7 @@ B. Staying at the home of another person or family for no more than 90 days stra
 C. Sleeping in a place not designed for, or normally used as, a place to sleep (e.g., a hallway, a bus station,
 a lobby, or similar places).
 
-# CalFresh Program Rules and Penalties
+# Program Rules and Penalties
 You are committing a crime if you give false or wrong information, or do not give all the information **on purpose** to try to get CalFresh benefits that you are not eligible to receive, or to help someone else get benefits that they are not eligible to receive. You must pay back any benefits you get that you were not eligible to receive.
 
 | I understand that if I... | I may... |
@@ -158,7 +158,7 @@ Any use of your EBT card by you, a household member, your authorized representat
 
 If you do not report that another person you do not want to spend your benefits has your PIN and you do not get your PIN changed, any benefits used will **not** be replaced.
 
-# Rights and Responsibilities
+# Your Rights and Responsibilities
 ## You have a responsibility to:
 - Give the County all information needed to determine your eligibility.
 - Give the County proof of the information you have when it is needed.
