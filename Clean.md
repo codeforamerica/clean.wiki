@@ -1,5 +1,3 @@
-Welcome to the calfresh-and-so-clean wiki!
-
 ## Meeting notes
 - [[2014.01.15 Clean growth w Liliana]]
 
