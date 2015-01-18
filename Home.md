@@ -1,7 +1,7 @@
 Welcome to the calfresh-and-so-clean wiki!
 
 ## Meeting notes
-- [2014.01.15 Clean growth with Liliana[2014.01.15-Clean-growth-w--Liliana]]
+- [2014.01.15 Clean growth with Liliana][2014.01.15-Clean-growth-w--Liliana]
 
 ## Big chunks of text
 Here's the source for the CF 285 CalFresh application: http://www.cdss.ca.gov/cdssweb/entres/forms/English/CF285.pdf
