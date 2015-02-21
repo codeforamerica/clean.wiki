@@ -5,7 +5,11 @@ An exhaustive list of business process blips as we discover them:
 * **Household conflict**: When an applicant already has an active case but with a different household (for example, they applied alone but are already on a case with a spouse), current biz process is to contact the client to confirm whether or not they want to apply with a different household. I worry that we won't be able to reach some clients and then their case will stall...hopefully we can figure out a way to move this case along to the next step (interview) without requiring an additional contact.
 
 Various reasons that **RM can't clear the case**:
-- Already active case/pending application > how do additional verification docs get added to the case?
-- On CalWORKS > How do get info/verification docs to the CW case worker?
+- Ambiguous household > Requires customer contact to clarify before a case is identified/created
+- Case/application already exists > RM needs to send verification docs elsewhere to be processed
+- Customer on SSI > Requires customer contact to confirm intent to apply
+- Customer active in another County > Requires customer contact to confirm intent to ICT
+- Customer on CW > RM needs a way to forward application/verification docs to CW worker
+- ES > RM needs more information in order to place case into ES call queue
 
 Right now my basic perspective is that **we lose ~10% of clients every time we need to contact them**. I made this number up but hopefully we can nail it down over time.
