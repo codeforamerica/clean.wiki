@@ -19,6 +19,7 @@
   - PIN never shows up in the mail
   - Docs/letters in wrong language
   - NOAs are confusing
+- Strong sense of 'don't bite the hand that feeds you' in SC because they fund large segments of the food bank. "Baby steps in system change."
 
 ## 3.9.2015 SMC County
 **BLUF:** They're interested. Next step is an in-person meeting to present our work and discuss how a pilot would work.
