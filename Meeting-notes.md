@@ -1,3 +1,25 @@
+## 3.9.2015 SecondHarvest FB
+**BLUF:** They're interested. Next step is an in-person meeting to present our work and discuss how a pilot would work.
+
+- Spoke with Anna
+- SecondHarvest works in SMC and Santa Clara County
+- ~175 apps/mo in SMC, ~275 apps/mo in SC
+- Hard pops to reach: Homeless, mixed status, seniors
+- Outreach process
+  - ~20% apps come in via their call center and they do BCW over the phone
+  - ~80% comes from stationing at sites with computer + printer + scanner
+  - No systematic FU
+  - Some big sites: WIC, medical clinics, senior centers, fairs/events
+  - ~60% approval in SC, 50% in SMC
+- SC basically doesn't do phone interviews (bad experience overall)
+- SMC does great job with phone interviews
+- Biggest challenges
+  - Ghost verification docs (BCW docs never show up in the agency)
+  - No way to discuss special situation in BCW (no free text area)
+  - PIN never shows up in the mail
+  - Docs/letters in wrong language
+  - NOAs are confusing
+
 ## 3.9.2015 SMC County
 **BLUF:** They're interested. Next step is an in-person meeting to present our work and discuss how a pilot would work.
 
