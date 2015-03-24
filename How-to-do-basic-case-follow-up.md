@@ -7,7 +7,7 @@ You now have clients. Your mission is to make them super happy. If that means dr
 - SF CalFresh phone #: (415) 558-1001
 - SF CalFresh Connect phone # (don't wait on hold): (415) 237-6441
 - Basics on CalFresh eligibility: https://github.com/codeforamerica/health/wiki/CalFresh-eligibility
-- **How to submit verification docs **
+- *How to submit verification docs*
   - Email is preferred: food@sfgov.org (include case #, full name, DOB)
   - MMS/picture text it to me: [personal or burner, your preference]
   - Fax (bleh): (415) 355-2300
@@ -40,4 +40,4 @@ First we need to get some info from HSA to understand what is going on with the 
 4. Be helpful:
   - If scheduled interview > Share the date and make sure
   - If they need to reschedule interview > Tell them to call the CalFresh office to schedule a new time
-  - If missing verification docs, help get them in (see #Resources above)
+  - If missing verification docs, help get them in (see https://github.com/codeforamerica/clean/wiki/How-to-do-basic-case-follow-up#resources above)
