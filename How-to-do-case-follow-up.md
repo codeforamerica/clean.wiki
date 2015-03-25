@@ -7,8 +7,8 @@ You now have clients. Your mission is to make them super happy. If that means dr
 - SF CalFresh phone #: (415) 558-1001
 - SF CalFresh Connect phone # (don't wait on hold): (415) 237-6441
 - Basics on CalFresh eligibility: https://github.com/codeforamerica/health/wiki/CalFresh-eligibility
-- *How to submit verification docs*
-  - Email is preferred: food@sfgov.org (include case #, full name, DOB)
+- **How to submit verification docs**
+  - Email is preferred: food@sfgov.org (include full name, DOB and case # if you have it in the email)
   - MMS/picture text it to me: [personal or burner, your preference]
   - Fax (bleh): (415) 355-2300
   - Mail (bleh): CalFresh, P.O. Box 7988, San Francisco, CA 94120
@@ -22,15 +22,14 @@ Before you start, here are a few things to keep in mind:
 First we need to get some info from HSA to understand what is going on with the case and what the client needs to do next.
 
 1. Open the **concierge** tab and find your cases via the **owner** column: https://docs.google.com/spreadsheets/d/10V35ZFq26RbCPzV_M-zfKH--UHkLyqmcrB_qLILErKo/edit#gid=1562188399
-2. Call SF CalFresh at **(415) 558-1001**
-3. Introduce yourself. Be prepared to share case # OR (name + DOB) so the EW can find the case. There should be a Release of Information to Code for America in iFiles. If the EW does not see it ask them to check again in Q-Flow or iFiles. If not just note that and move on.
-5. Once you're discussing a case, aim to understand exactly what the client needs to do next:
-  - If the case is **denied**, figure out why and what the client can do next. Note that in SF, clients have **60 days** to turn in verification docs.
+2. Call SF CalFresh at **(415) 558-1001** and introduce yourself. Be prepared to share case # OR (name + DOB) so the EW can find the case. There should be a Release of Information to Code for America in iFiles. If the EW does not see it ask them to check again in Q-Flow or iFiles. If not just note that and move on.
+3. Once you're discussing a case, aim to **understand exactly what the client needs to do next**:
+  - If the case is **denied**, figure out why and what the client can do next. Note that in SF, clients have **30 days** from the application date to complete the interview and **60 days** to turn in verification docs.
   - If the case is **pending** it's usually for one of 3 reasons:
     - Waiting for interview > Get the scheduled interview date/time from the EW > Client needs to pickup their phone when the time comes
     - Missed interview > Client needs to call to schedule (415) 558-1001 another interview appointment
     - Missing verification docs > Understand exactly what they need. Push if you don't think it should actually be required. So far I've got 2 cases approved by pushing at this step.
-6. **Update the pink cols in the concierge** tab of the spreadsheet and move on to the next case.
+6. **Update the pink columns in the concierge** tab of the spreadsheet and move on to the next case.
 
 ### 2) Follow up with client
 
@@ -38,6 +37,6 @@ First we need to get some info from HSA to understand what is going on with the 
 2. Note the client's contact preferences: language, phone, email, and text. Don't contact anyone in a language or channel that they didn't select.
 3. Intro yourself...open to ideas here. Maybe: "Hi my name is [NAME] and I'm calling about your CalFresh case, do you have a minute to talk?" If they ask say you
 4. Be helpful:
-  - If scheduled interview > Share the date and make sure
+  - If scheduled interview > Share the date and make sure they can make that time.
   - If they need to reschedule interview > Tell them to call the CalFresh office to schedule a new time
   - If missing verification docs, help get them in (see https://github.com/codeforamerica/clean/wiki/How-to-do-basic-case-follow-up#resources above)
