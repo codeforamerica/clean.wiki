@@ -8,12 +8,14 @@ You now have clients. Your mission is to make them super happy. If that means dr
 - SF CalFresh phone #: (415) 558-1001
 - SF CalFresh Connect phone # (don't wait on hold): (415) 237-6441
 - Basics on CalFresh eligibility: https://github.com/codeforamerica/health/wiki/CalFresh-eligibility
-- **How to help EWs find our Release of Information**
+
+## How to help EWs find our Release of Information
   - "It is attached to the CF-285 PDF"
   - Check iFiles first
-  - If nothing is in iFiles, check Q-Flow. How to find our stuff in Q-Flow: Open Q-Flow > Tools > Customer Search > Search by CWIN of head of household > Click Attachments.
+  - If nothing is in iFiles, check Q-Flow. How to find our stuff in Q-Flow: Open Q-Flow > Tools > **Customer Search (not Case Search)** > Search by CWIN of head of household > Click Attachments.
   - If they still can't find anything, move on to the next case and let **Jake know the case details via DM in Slack**
-- **How to submit verification docs**
+
+## How to submit verification docs
   - Email is preferred: food@sfgov.org (include full name, DOB and case # if you have it in the email)
   - MMS/picture text it to me: [personal or burner, your preference]
   - Fax (bleh): (415) 355-2300
