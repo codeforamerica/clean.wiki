@@ -3,7 +3,8 @@
 You now have clients. Your mission is to make them super happy. If that means dropping off an EBT card at their work, do it. Remember that clients are like customers but more important because they can't shop around. 
 
 ## Resources
-- Private cases spreadsheet: https://docs.google.com/spreadsheets/d/10V35ZFq26RbCPzV_M-zfKH--UHkLyqmcrB_qLILErKo/edit#gid=594448163
+- [clean-cases](https://docs.google.com/spreadsheets/d/10V35ZFq26RbCPzV_M-zfKH--UHkLyqmcrB_qLILErKo/edit#gid=594448163) has HSA case info
+- [clean-concierge](https://docs.google.com/spreadsheets/d/18COnJtZ8KyXLUif_bsELbAnfE-CpahVFCtS3eUJO6hA/edit#gid=0) has applicant contact information
 - SF CalFresh phone #: (415) 558-1001
 - SF CalFresh Connect phone # (don't wait on hold): (415) 237-6441
 - Basics on CalFresh eligibility: https://github.com/codeforamerica/health/wiki/CalFresh-eligibility
@@ -26,9 +27,11 @@ Before you start, here are a few things to keep in mind:
 ### 1) Get info from HSA
 First we need to get some info from HSA to understand what is going on with the case and what the client needs to do next.
 
-1. Open the **concierge** tab and find your cases via the **owner** column: https://docs.google.com/spreadsheets/d/10V35ZFq26RbCPzV_M-zfKH--UHkLyqmcrB_qLILErKo/edit#gid=1562188399
-2. Call SF CalFresh at **(415) 558-1001** and introduce yourself. Be prepared to share case # OR (name + DOB) so the EW can find the case. There should be a Release of Information to Code for America in iFiles. If the EW does not see it ask them to check again in Q-Flow or iFiles. If not just note that and move on.
-3. Once you're discussing a case, aim to **understand exactly what the client needs to do next**:
+
+1. Open [clean-concierge](https://docs.google.com/spreadsheets/d/18COnJtZ8KyXLUif_bsELbAnfE-CpahVFCtS3eUJO6hA/edit#gid=0) and find your cases via the **owner** column:
+2. Check the [clean-cases](https://docs.google.com/spreadsheets/d/10V35ZFq26RbCPzV_M-zfKH--UHkLyqmcrB_qLILErKo/edit#gid=594448163) to see what info we already have. If you need more info...
+3. Call SF CalFresh at **(415) 558-1001** and introduce yourself. Be prepared to share case # OR name + DOB so the EW can find the case. There should be a Release of Information to Code for America in iFiles. If the EW does not see it ask them to check again in Q-Flow or iFiles. If not just note that and move on.
+4. Once you're discussing a case, aim to **understand exactly what the client needs to do next**:
   - If the case is **denied**, figure out why and what the client can do next. Note that in SF, clients have **30 days** from the application date to complete the interview and **60 days** to turn in verification docs.
   - If the case is **pending** it's usually for one of 3 reasons:
     - Waiting for interview > Get the scheduled interview date/time from the EW > Client needs to pickup their phone when the time comes
@@ -38,7 +41,7 @@ First we need to get some info from HSA to understand what is going on with the 
 
 ### 2) Follow up with client
 
-1. Open the **concierge** tab: https://docs.google.com/spreadsheets/d/10V35ZFq26RbCPzV_M-zfKH--UHkLyqmcrB_qLILErKo/edit#gid=1562188399
+1. Open [clean-concierge](https://docs.google.com/spreadsheets/d/18COnJtZ8KyXLUif_bsELbAnfE-CpahVFCtS3eUJO6hA/edit#gid=0)
 2. Note the client's contact preferences: language, phone, email, and text. Don't contact anyone in a language or channel that they didn't select.
 3. Intro yourself...open to ideas here. Maybe: "Hi my name is [NAME] and I'm calling about your CalFresh case, do you have a minute to talk?" If they ask say you
 4. Be helpful:
