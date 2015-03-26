@@ -39,7 +39,7 @@ First we need to get some info from HSA to understand what is going on with the 
     - Waiting for interview > Get the scheduled interview date/time from the EW > Client needs to pickup their phone when the time comes
     - Missed interview > Client needs to call to schedule (415) 558-1001 another interview appointment
     - Missing verification docs > Understand exactly what they need. Push if you don't think it should actually be required. So far I've got 2 cases approved by pushing at this step.
-6. **Update the pink columns in the concierge** tab of the spreadsheet and move on to the next case.
+6. **Update the blue columns in the concierge** sheet and move on to the next case.
 
 ### 2) Follow up with client
 
@@ -50,3 +50,4 @@ First we need to get some info from HSA to understand what is going on with the 
   - If scheduled interview > Share the date and make sure they can make that time.
   - If they need to reschedule interview > Tell them to call the CalFresh office to schedule a new time
   - If missing verification docs, help get them in (see https://github.com/codeforamerica/clean/wiki/How-to-do-basic-case-follow-up#resources above)
+5. If you did something that impacted the case, note it in the last blue column of [clean-cases](https://docs.google.com/spreadsheets/d/10V35ZFq26RbCPzV_M-zfKH--UHkLyqmcrB_qLILErKo/edit#gid=594448163)
