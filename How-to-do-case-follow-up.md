@@ -29,7 +29,6 @@ Before you start, here are a few things to keep in mind:
 ### 1) Get info from HSA
 First we need to get some info from HSA to understand what is going on with the case and what the client needs to do next.
 
-
 1. Open [clean-concierge](https://docs.google.com/spreadsheets/d/18COnJtZ8KyXLUif_bsELbAnfE-CpahVFCtS3eUJO6hA/edit#gid=0) and find your cases via the **owner** column:
 2. Check the [clean-cases](https://docs.google.com/spreadsheets/d/10V35ZFq26RbCPzV_M-zfKH--UHkLyqmcrB_qLILErKo/edit#gid=594448163) to see what info we already have. If you need more info...
 3. Call SF CalFresh at **(415) 558-1001** and introduce yourself. Be prepared to share case # OR name + DOB so the EW can find the case. There should be a Release of Information to Code for America in iFiles. If the EW does not see it ask them to check again in Q-Flow or iFiles. If not just note that and move on.
@@ -51,3 +50,10 @@ First we need to get some info from HSA to understand what is going on with the 
   - If they need to reschedule interview > Tell them to call the CalFresh office to schedule a new time
   - If missing verification docs, help get them in (see https://github.com/codeforamerica/clean/wiki/How-to-do-basic-case-follow-up#resources above)
 5. If you did something that impacted the case, note it in the last blue column of [clean-cases](https://docs.google.com/spreadsheets/d/10V35ZFq26RbCPzV_M-zfKH--UHkLyqmcrB_qLILErKo/edit#gid=594448163)
+
+## Feedback/issues
+- Slack small questions/notes to @jake or the group in #health-working
+- If you have a policy/eligibility question or see a common problem, open [an issue](https://github.com/codeforamerica/clean/issues/new) with the concierge label and assign it to @lippytak
+- If you the case is complex or borked, we can escalate it to the Food Bank and/or HSA. Change the owner to Jake and leave some notes in the Escalate column. I'll escalate accordingly.
+
+## Escalation process
