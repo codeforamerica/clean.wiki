@@ -51,9 +51,10 @@ First we need to get some info from HSA to understand what is going on with the 
   - If missing verification docs, help get them in (see https://github.com/codeforamerica/clean/wiki/How-to-do-basic-case-follow-up#resources above)
 5. If you did something that impacted the case, note it in the last blue column of [clean-cases](https://docs.google.com/spreadsheets/d/10V35ZFq26RbCPzV_M-zfKH--UHkLyqmcrB_qLILErKo/edit#gid=594448163)
 
-## Feedback/issues
+## Feedback/problems/questions
 - Slack small questions/notes to @jake or the group in #health-working
 - If you have a policy/eligibility question or see a common problem, open [an issue](https://github.com/codeforamerica/clean/issues/new) with the concierge label and assign it to @lippytak
 - If you the case is complex or borked, we can escalate it to the Food Bank and/or HSA. Change the owner to Jake and leave some notes in the Escalate column. I'll escalate accordingly.
 
 ## Escalation process
+TBD
