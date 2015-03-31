@@ -57,6 +57,6 @@ First we need to get some info from HSA to understand what is going on with the 
 - If your case is too complicated or messed up, we can escalate it to the Food Bank and/or HSA. Change the owner to Jake and leave some notes in the Escalate column. I'll escalate accordingly.
 
 ## Escalation process
-1. Escalate to Jake: If your case is too complicated or messed up, we can escalate it to the Food Bank and/or HSA. Change the owner to Jake, leave some notes in the Escalate column, and ping me on Slack. I'll review these at least weekly on Mondays
-2. Jake escalates to James: Basic process is to email James (CC Beverly, Tiana) with first name, case number, app date, issue description, suggested next step. Follow up in 3 days + 7 days (via Boomerang)
-3. Jake escalates to Leo/Tiana: If there are reepeat, training, or policy issues, I'll go to Leo/Tiana to address.
+1. **E1 = Jake**: If your case is too complicated or messed up, we can escalate it to the Food Bank and/or HSA. Change the owner to Jake, leave some notes in the Escalate column, and ping me on Slack. I'll review these at least weekly on Mondays
+2. **E2 = James/Tiana**: Basic process is to email James (CC Beverly, Tiana) with first name, case number, app date, issue description, suggested next step. Follow up in 3 days + 7 days (via Boomerang)
+3. **E3 = Leo/Tiana** escalates to Leo/Tiana: If there are reepeat, training, or policy issues, I'll go to Leo/Tiana to address.
