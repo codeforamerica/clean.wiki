@@ -57,4 +57,8 @@ First we need to get some info from HSA to understand what is going on with the 
 - If your case is too complicated or messed up, we can escalate it to the Food Bank and/or HSA. Change the owner to Jake and leave some notes in the Escalate column. I'll escalate accordingly.
 
 ## Escalation process
-TBD
+- If your case is too complicated or messed up, we can escalate it to the Food Bank and/or HSA. Change the owner to Jake, leave some notes in the Escalate column, and ping me on Slack.
+- I'll escalate new cases weekly on Mondays
+- Basic process is to email James (CC Beverly, Tiana) with first name, case number, app date, issue description, suggested next step
+- Follow up in 3 days + 7 days (via Boomerang)
+- Update case info in the concierge spreadsheet
