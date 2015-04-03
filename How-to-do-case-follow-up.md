@@ -39,7 +39,7 @@ First we need to get some info from HSA to understand what is going on with the 
 - SF CalFresh Connect phone # (don't wait on hold): (415) 237-6441
 - Basics on CalFresh eligibility: https://github.com/codeforamerica/health/wiki/CalFresh-eligibility
 
-## How to help EWs find our Release of Information
+## How to help EWs find our CF-285 and Release of Information
   - "It is attached to the CF-285 PDF"
   - Check iFiles first
   - If nothing is in iFiles, check Q-Flow. How to find our stuff in Q-Flow: Open Q-Flow > Tools > **Customer Search (not Case Search)** > Search by CWIN of head of household > Click Attachments.
