@@ -8,8 +8,8 @@ Provide the number if you need to have the interpreter place an outside call (i.
 5. The interpreter will call the client and then either connect you or let you know that the call went to voicemail.
 
 ## To check account usage
-[Language Line Self-Service Portal](https://webpi.languageline.com/webpi/go/login/)
-login information can be found in [this Google Doc](https://docs.google.com/a/codeforamerica.org/document/d/1Bro_dVw3i1kkuLnfIcQi7HCcgyCDh__K4Gmtkr3ezb4/edit?usp=sharing)
+Go to the [Language Line Self-Service Portal.](https://webpi.languageline.com/webpi/go/login/)
+Login information can be found in [this Google Doc](https://docs.google.com/a/codeforamerica.org/document/d/1Bro_dVw3i1kkuLnfIcQi7HCcgyCDh__K4Gmtkr3ezb4/edit?usp=sharing)
 
 ## Tips for Using a Phone Interpreter
   - **Brief the interpreter.** Give the interpreter your name and your client's name. Inform them that you are calling in regards to CalFresh. If you need the interpreter to dial-out, give them the client's phone number.  
