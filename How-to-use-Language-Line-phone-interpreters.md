@@ -29,3 +29,6 @@ Login information can be found in [this Google Doc](https://docs.google.com/a/co
 you are aware of. If the interpreter feels that a particular question is culturally inappropriate, he or she might ask you to rephrase the question.  
 
   - **Closing of the call.** The interpreter will wait for you to initiate the closing of the call. When appropriate, the interpreter will offer further assistance and will be the last to disconnect from the call. Remember to thank the interpreter for his or her efforts at the end of the session.
+
+## Resources
+  - [Top 20 languages available poster](http://www.languageline.com/assets/DeskTop-Display.pdf)
