@@ -1,6 +1,6 @@
 ## How to connect to an interpreter
 1. To connect to an interpreter, dial **1 (888) 808-9008**.
-2. At the prompt, enter your 8-digit PIN number: **23941245**.
+2. At the prompt, enter your 8-digit PIN number: found in [Google Doc.](https://docs.google.com/a/codeforamerica.org/document/d/1Bro_dVw3i1kkuLnfIcQi7HCcgyCDh__K4Gmtkr3ezb4/edit?usp=sharing)
 3. Speak the name of the desired language. (e.g. Spanish)
 4. If the language you requested is correct, press 1.
 5. An interpreter will be connected. Tell them what you want to accomplish and give them any special instructions.
