@@ -3,6 +3,7 @@ Notes on the best way to get through each of the SAWS when applying for CalFresh
 
 
 ##### MBCW
+- Home screen > Apply for Benefits > Get Started > 'Start a CalFresh application without signing in or creating an MyBenefits CalWIN account'
 - Leave contact preferences blank
 - Electronic-sig with client name (not AR)
 - Leave 'Info on People' blank except 'Disability' = No
