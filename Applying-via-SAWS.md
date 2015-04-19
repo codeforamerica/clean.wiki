@@ -35,4 +35,5 @@ Notes on the best way to get through each of the SAWS when applying for CalFresh
 - ...put "Alan" in the first name, "Williams" in the last name, then leave the phone number blank...
 - ...and then, make sure you select "no" when asked "Do you want to name someone to receive and spend CalFresh Benefits for your household?"
 -Don't answer questions that aren't required, save for information we have: sex, contact info, ssn, etc
-- Don't answer income questions
+- Don't answer income questions or expense questions unless they might be eligible for ES
+- Don't consent to sharing information with the healthy families program.
